@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chabel Bossa’s six interactive studies in multilingual scheduling, speech recognition and local model inference. Explore measurements, code and limitations.">
+  <meta name="author" content="Chabel Holdo Bossa">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Applied AI Lab · Chabel Bossa</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="core.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <header class="mast wrap">
+    <a class="signature" href="#top"><img src="mark.svg" alt="" width="33" height="33">Chabel Bossa</a>
+    <nav aria-label="External links">
+      <a href="https://www.chester-dev.com/">Portfolio ↗</a>
+      <a href="https://github.com/chabelbossa/applied-ai-lab">Source code ↗</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <noscript><p>Enable JavaScript to change the examples. The summaries, limitations and links are available below.</p></noscript>
+    <section id="work" aria-labelledby="title">
+      <div class="intro">
+        <div>
+          <div class="tag">Chabel Holdo Bossa &nbsp; / &nbsp; Software engineer in Benin</div>
+          <h1 id="title" tabindex="-1">Applied AI <em>Lab</em></h1>
+        </div>
+        <p>I study how AI systems behave under real constraints. Here you can change a quota, inspect a transcription error or see what actually fits in memory.</p>
+      </div>
+      <div class="rule"><h2>Six interactive studies</h2><span>December 2026</span></div>
+      <div class="cards">
+        <a class="card" href="#voicebench">
+          <div class="art mint" aria-hidden="true">
+            <svg viewBox="0 0 320 146">
+              <g class="ticks"><path d="M82 20V124 M155 20V124 M228 20V124"/><path d="M301 20V124"/></g>
+              <g class="labels"><text x="17" y="32">CT2</text><text x="17" y="60">CPU 4</text><text x="17" y="88">CPU 1</text><text x="17" y="116">MPS</text></g>
+              <path class="stroke fade" d="M82 28H171 M82 56H192 M82 84H200 M82 112H276"/>
+              <g class="dots"><circle cx="171" cy="28" r="6"/><circle cx="192" cy="56" r="6"/><circle cx="200" cy="84" r="6"/><circle cx="276" cy="112" r="6"/></g>
+              <text x="185" y="32" class="bold">1.219 s</text>
+            </svg>
+          </div>
+          <div class="body"><span class="tag">01 &nbsp; Speech benchmarking</span><h3>VoiceBench Local</h3>
+          <p>Which Whisper engine has the lowest tail latency? Two run orders gave different winners.</p>
+          <span class="more">Compare 160 requests <b>↗</b></span></div>
+        </a>
+        <a class="card" href="#linguafair">
+          <div class="art peach" aria-hidden="true">
+            <svg viewBox="0 0 320 146">
+              <g class="labels"><text x="24" y="32">OPEN</text><text x="24" y="90">50% MIN.</text></g>
+              <g class="blocks"><rect x="24" y="40" width="72" height="26"/><rect x="98" y="40" width="48" height="26"/><rect x="148" y="40" width="73" height="26"/><rect x="223" y="40" width="73" height="26"/>
+              <rect class="accent" x="24" y="98" width="97" height="26"/><rect x="123" y="98" width="48" height="26"/><rect x="173" y="98" width="73" height="26"/></g>
+              <g class="letters"><text x="60" y="57">A1</text><text x="122" y="57">A3</text><text x="184" y="57">A4</text><text x="260" y="57">A6</text><text x="72" y="115">B2</text><text x="147" y="115">A3</text><text x="209" y="115">A6</text></g>
+            </svg>
+          </div>
+          <div class="body"><span class="tag">02 &nbsp; Operations research</span><h3>LinguaFair</h3>
+          <p>One server, five languages. How many replies can arrive on time if every language gets a minimum share?</p>
+          <span class="more">Run the scheduler <b>↗</b></span></div>
+        </a>
+        <a class="card" href="#webgpu">
+          <div class="art blue" aria-hidden="true">
+            <svg viewBox="0 0 320 146">
+              <g class="labels"><text x="22" y="34">ACTIVE</text><text x="22" y="93">RESIDENT</text></g>
+              <g class="blocks"><rect x="22" y="42" width="69" height="22"/><rect x="22" y="101" width="208" height="22" opacity=".55"/><rect x="232" y="101" width="66" height="22"/></g>
+              <g class="bold"><text x="101" y="58">166 MB</text><text x="246" y="93">660 MB</text></g>
+            </svg>
+          </div>
+          <div class="body"><span class="tag">03 &nbsp; GPU inference</span><h3>WebGPU Inference Lab</h3>
+          <p>Mixed INT8 needs 166 MB of active weights. Why does the benchmark keep 660 MB allocated?</p>
+          <span class="more">Set a memory budget <b>↗</b></span></div>
+        </a>
+        <a class="card" href="#speechguard">
+          <div class="art sand" aria-hidden="true">
+            <svg viewBox="0 0 320 146">
+              <text class="labels" x="23" y="34">REFERENCE</text>
+              <text class="phrase" x="23" y="60">Nori paid 15,000 FCFA.</text>
+              <text class="labels" x="23" y="91">TRANSCRIPT</text>
+              <rect x="19" y="99" width="50" height="26" fill="#ffd098"/><rect x="117" y="99" width="79" height="26" fill="#ffd098"/>
+              <text class="phrase" x="23" y="118">Noli paid 50,000 FCFA.</text>
+            </svg>
+          </div>
+          <div class="body"><span class="tag">04 &nbsp; AI evaluation</span><h3>SpeechGuard</h3>
+          <p>A name changes. An amount changes. A negation slips through. Find the limits of a transcript check.</p>
+          <span class="more">Try a fictional example <b>↗</b></span></div>
+        </a>
+        <a class="card" href="#offline-voice">
+          <div class="art lavender" aria-hidden="true">
+            <svg viewBox="0 0 320 146">
+              <g class="labels"><text x="22" y="38">32 TOKENS</text><text x="22" y="95">64 TOKENS</text></g>
+              <path class="stroke" d="M23 56H160 M23 113H237"/>
+              <circle class="dots" cx="160" cy="56" r="5"/><circle class="dots" cx="237" cy="113" r="5"/>
+              <g class="bold"><text x="173" y="60">3.04 s</text><text x="249" y="117">4.75 s</text></g>
+            </svg>
+          </div>
+          <div class="body"><span class="tag">05 &nbsp; Edge AI</span><h3>Offline Kinyarwanda Voice AI</h3>
+          <p>From WAV upload to a local answer on one Mac. How much longer does the user wait for a larger output limit?</p>
+          <span class="more">Trace two requests <b>↗</b></span></div>
+        </a>
+        <a class="card" href="#spatial-asr">
+          <div class="art aqua" aria-hidden="true">
+            <svg viewBox="0 0 320 146">
+              <defs><g id="cube">
+                <g class="wire"><path d="M0 14L28 0L58 14L30 28Z M0 62L28 48L58 62L30 76Z M0 14V62 M28 0V48 M58 14V62 M30 28V76"/></g>
+                <g class="dots"><circle cx="0" cy="14" r="3"/><circle cx="0" cy="62" r="3"/><circle cx="28" cy="0" r="3"/><circle cx="28" cy="48" r="3"/><circle cx="58" cy="14" r="3"/><circle cx="58" cy="62" r="3"/><circle cx="30" cy="28" r="3"/><circle cx="30" cy="76" r="3"/></g>
+              </g></defs>
+              <use href="#cube" x="29" y="22"/><use href="#cube" x="131" y="22"/><use href="#cube" x="233" y="22"/>
+              <g class="rings"><circle cx="87" cy="84" r="8"/><circle cx="189" cy="36" r="8"/><circle cx="261" cy="22" r="8"/><circle cx="291" cy="36" r="8"/></g>
+              <g class="bold"><text x="48" y="124">A6</text><text x="150" y="124">B7</text><text x="233" y="124">C3 + C7</text></g>
+            </svg>
+          </div>
+          <div class="body"><span class="tag">06 &nbsp; Signal processing</span><h3>Spatial ASR</h3>
+          <p>A microphone position wins on one set of sentences. Does it still work when the sentences change?</p>
+          <span class="more">Inspect 24 positions <b>↗</b></span></div>
+        </a>
+      </div>
+    </section>
+    <nav class="back" aria-label="Studies"><a href="#work">← All six studies</a></nav>
+
+    <article class="study" id="voicebench" tabindex="-1">
+      <div class="tag">01 / Speech benchmarking · Released tool</div>
+      <h2>VoiceBench Local</h2>
+      <p class="lead">Which configuration keeps the slowest requests under control? I timed four setups on the same clips, then reversed the order of the setups.</p>
+      <div class="experiment">
+        <div class="toolbar">
+          <h3>Warm latency</h3>
+          <label>Configuration order
+            <select id="order"><option value="forward">Forward</option><option value="reverse">Reverse</option></select>
+          </label>
+        </div>
+        <p class="small" id="orderText"></p>
+        <div id="latencies" class="bars"></div>
+        <p id="speed" class="answer" role="status"></p>
+        <p class="small">Bars start at zero. The 90th percentile is the 18th value in each sorted set of 20 warm requests. Shorter is better.</p>
+      </div>
+      <div class="explanation">
+        <h3>What the tool measures</h3>
+        <div><p>The CLI verifies that both runs use the same recordings, order and references. It separates loading and the first transcription from warm requests. You can inspect latency alongside word errors in the HTML reports.</p>
+        <p>On a shared Apple M3 Pro, ten Kinyarwanda clips × two passes × four setups × two orders gave 160 timings. CTranslate2 had the lowest p90 going forward. Four-thread PyTorch CPU led in reverse. The clip order stayed fixed and other workloads varied.</p>
+        <p>All eight processes produced matching text, with 24 word edits in 216 reference words per process. These repeated clips come from a training shard. The result gives no estimate of accuracy on unseen speech.</p></div>
+      </div>
+      <nav class="links"><a href="https://github.com/chabelbossa/voicebench-local/releases/tag/v0.1.0">Get v0.1.0 ↗</a><a href="https://github.com/chabelbossa/voicebench-local/tree/v0.1.0">CLI and protocol ↗</a><a href="https://github.com/chabelbossa/voicebench-local/blob/v0.1.0/src/voicebench/example.json">All measurements ↗</a></nav>
+    </article>
+
+    <article class="study" id="linguafair" tabindex="-1">
+      <div class="tag">02 / Operations research · Scheduling</div>
+      <h2>LinguaFair</h2>
+      <p class="lead">How many requests can finish on time while guaranteeing a minimum service rate for each language? First try a six-job example you can solve by hand.</p>
+      <div class="experiment">
+        <div class="toolbar"><h3>One server, two languages</h3>
+          <label>Minimum per language <select id="quota"><option value="0">0%</option><option value="50" selected>50%</option><option value="75">75%</option></select></label>
+          <label>Duration of B2 <select id="duration"><option value="4">4 units</option><option value="3">3 units</option></select></label>
+        </div>
+        <p>Each job must finish within six time units of arrival. Once started, it runs to completion. A rejected job still counts in its language’s total.</p>
+        <div class="scroll" tabindex="0" role="region" aria-label="Six job example">
+          <table class="compact"><thead><tr><th>Job</th><th>A1</th><th>B2</th><th>A3</th><th>A4</th><th>B5</th><th>A6</th></tr></thead>
+          <tbody><tr><th>Arrival</th><td>0</td><td>0</td><td>2</td><td>2</td><td>3</td><td>5</td></tr>
+          <tr><th>Duration</th><td>3</td><td id="b2">4</td><td>2</td><td>3</td><td>6</td><td>3</td></tr>
+          <tr><th>Deadline</th><td>6</td><td>6</td><td>8</td><td>8</td><td>9</td><td>11</td></tr></tbody></table>
+        </div>
+        <div id="timeline" aria-hidden="true"></div>
+        <p id="schedule" class="answer" role="status"></p>
+        <p class="small">The browser checks all 64 subsets. Since release times and deadlines have the same order, each feasible subset can run in release order.</p>
+      </div>
+      <div class="experiment">
+        <h3>Now try 1,000 requests</h3>
+        <p>This replay has 200 arrivals in each of five languages. I solved the integer program in advance for 18 service requirements. The last one is infeasible.</p>
+        <label for="floor">Minimum per language <span class="value" aria-hidden="true" id="floorValue"></span></label>
+        <input type="range" min="0" max="17" value="5" step="1" id="floor">
+        <p id="maximum" class="answer" role="status"></p>
+        <p class="small">At 90%, the maximum is 902. At 90.5%, each group would need 181 completions, or 905 in total. The looser constraint already rules that out.</p>
+      </div>
+      <div class="explanation"><h3>What the solver knows</h3><div>
+        <p>I used measured Qwen3-1.7B Q8 timings on questions from Belebele in Amharic, English, French, Kinyarwanda and Yoruba. Arrival times are simulated. Each request has 856.43 ms to finish.</p>
+        <p>The offline model knows the future. It maximizes the number of timely replies subject to the server’s capacity and a minimum count per language. At 83.5% it still completes 918. At 84% it completes 917.</p>
+        <p>A live scheduler only has estimates. On this stream an admission rule completed 900 with a worst-language rate of 77%. Least slack reached 860 and 83%. The open question is whether a rule can improve service for the least served language while keeping at least 95% of admission’s total on new workloads. This measures timeliness alone.</p>
+      </div></div>
+      <nav class="links"><a href="https://github.com/chabelbossa/applied-ai-lab/blob/main/core.js">Toy solver and quota values ↗</a><a href="https://huggingface.co/datasets/facebook/belebele">Belebele ↗</a><a href="https://huggingface.co/Qwen/Qwen3-1.7B-GGUF">Qwen checkpoint family ↗</a></nav>
+    </article>
+
+    <article class="study" id="webgpu" tabindex="-1">
+      <div class="tag">03 / GPU inference · Systems report</div>
+      <h2>WebGPU Inference Lab</h2>
+      <p class="lead">A 166 MB model sounds like a fit for a 180 MB budget. Switch the accounting method to see what stays allocated in this benchmark.</p>
+      <div class="experiment">
+        <div class="toolbar">
+          <label>Count these weights <select id="metric"><option value="active">Active</option><option value="resident">Resident</option></select></label>
+          <label for="memory">Weight limit <span class="value" aria-hidden="true" id="limit"></span></label>
+        </div>
+        <input type="range" id="memory" min="50" max="800" value="180" step="5">
+        <p class="small">Require at least 95% top-token agreement with WebGPU FP32 and perplexity at most 21. Speed is the lower of the two median decode rates. MB are decimal.</p>
+        <p class="answer" id="match" role="status"></p>
+        <div class="scroll" tabindex="0" role="region" aria-label="Six weight formats">
+          <table class="gpuTable"><thead><tr><th>Format</th><th>MB</th><th>Agreement</th><th>Perplexity</th><th>Tokens/s</th><th>Decision</th></tr></thead><tbody id="formats"></tbody></table>
+        </div>
+      </div>
+      <div class="explanation"><h3>Why memory changes</h3><div>
+        <p>Mixed INT8 uses 166.09 MB of active weights. The benchmark keeps 497.76 MB of FP32 weights and allocates 162.46 MB of compressed copies, giving 660.22 MB of resident weights. Activations and caches require additional memory.</p>
+        <p>I extended <a href="https://github.com/retrogtx/gpt2-webgpu">Amrit Rai’s GPT-2 WebGPU engine</a> and measured six formats on a shared Apple M3 Pro. Two campaigns of six rounds per format produced 72 generations of 1,000 tokens. Mixed INT8 reached median decode rates of 126.90 and 52.30 tokens/s. The device load varied.</p>
+        <p>The quality panel compares fixed inputs at 1,110 positions. Mixed INT8 agreed with FP32 at 1,088. One changed token can still send a generated answer in a different direction.</p>
+      </div></div>
+      <nav class="links"><a href="https://github.com/chabelbossa/gpt2-webgpu/blob/main/docs/precision-study/README.md">Read the report ↗</a><a href="https://github.com/chabelbossa/gpt2-webgpu/tree/main/docs/precision-study/evidence">Measurements ↗</a><a href="https://github.com/chabelbossa/gpt2-webgpu">Engine fork ↗</a></nav>
+    </article>
+
+    <article class="study" id="speechguard" tabindex="-1">
+      <div class="tag">04 / AI evaluation · Research prototype</div>
+      <h2>SpeechGuard</h2>
+      <p class="lead">Which transcription should a person check first? Try the name and number rules below, then see what happens when a sentence changes meaning without changing either.</p>
+      <div class="experiment">
+        <h3>Fictional payment example</h3>
+        <p>Reference &nbsp; <strong>Nori paid 15,000 FCFA.</strong></p>
+        <label>Try a change
+          <select id="case"><option value="0">Name and amount</option><option value="1">Exact match</option><option value="2">Negation</option><option value="3">Number in words</option></select>
+        </label>
+        <p class="excerpt" id="hypothesis"></p>
+        <p id="verdict" class="answer" role="status"></p>
+      </div>
+      <div class="explanation"><h3>Where to listen first</h3><div>
+        <p>The prototype compares protected names and written numbers with a reference. A reviewer can listen, inspect competing transcripts and record a decision. This small browser version runs a fixed-name check and compares the literal sequence of numbers. It uses invented text.</p>
+        <p>In a pilot with 58 Hausa and Swahili development recordings, three conditions per recording produced 174 transcripts. Name and digit checks flagged 118 transcripts across 46 recordings. Of 44 digit changes, 19 flagged a row that the name check missed.</p>
+        <p>A flag asks for a review. It cannot establish that the transcript is wrong. Measuring precision and recall requires independent judgments on both flagged and unflagged examples. Those judgments are still open.</p>
+      </div></div>
+      <nav class="links"><a href="https://github.com/chabelbossa/applied-ai-lab/blob/main/core.js">Example rules ↗</a><a href="https://huggingface.co/datasets/google/fleurs">FLEURS dataset ↗</a></nav>
+    </article>
+
+    <article class="study" id="offline-voice" tabindex="-1">
+      <div class="tag">05 / Edge AI · Working application</div>
+      <h2>Offline Kinyarwanda Voice AI</h2>
+      <p class="lead">How much time does a longer answer cost? I compared the same two WAV uploads at two output limits on a single Mac.</p>
+      <div class="experiment">
+        <h3>From browser upload to visible answer</h3>
+        <ol class="pipeline"><li>WAV upload</li><li>Mbaza · CPU</li><li>Gemma · Metal</li><li>Browser</li></ol>
+        <label>Output limit <select id="cap"><option value="32">32 tokens</option><option value="64">64 tokens</option></select></label>
+        <div class="bars" id="waits"></div>
+        <p class="answer" id="extra" role="status"></p>
+        <p class="small">The GPU backend, quantized model and inputs are fixed. All four outputs hit their limits. A lower latency can come at the cost of an unfinished answer.</p>
+      </div>
+      <div class="explanation"><h3>How errors travel</h3><div>
+        <p>The local pipeline transcribes speech with Mbaza on CPU and runs a 4-bit Gemma model on Metal. At 32 tokens, the two browser requests took 3.04 and 2.79 seconds. At 64 tokens they took 4.75 and 4.44. Two examples illustrate the trade-off on this M3 Pro.</p>
+        <p>Across a separate 20-clip recognition test, the recognizer made 38 edits in 166 reference words. One omitted letter changed a negation. The next stage then carried the transcription error into the response. The video below traces that example at 01:03.</p>
+      </div></div>
+      <nav class="links"><a href="https://raw.githubusercontent.com/chabelbossa/digital-umuganda-edge-voice-ai/assessment-submission/output/video/Digital-Umuganda-offline-voice-demo.mp4">Original video · MP4 ↗</a><a href="https://github.com/chabelbossa/digital-umuganda-edge-voice-ai">Code and measurements ↗</a><a href="https://www.chester-dev.com/projects/digital-umuganda-edge-voice-ai" hreflang="fr">Étude en français ↗</a></nav>
+    </article>
+
+    <article class="study" id="spatial-asr" tabindex="-1">
+      <div class="tag">06 / Signal processing · Exploratory study</div>
+      <h2>Spatial ASR</h2>
+      <p class="lead">I used speech recognition errors to choose microphone positions. In region A, the best calibration position finished last on new sentences.</p>
+      <div class="experiment">
+        <div class="toolbar"><h3>One room, three regions</h3>
+          <label>Region <select id="region"><option>A</option><option>B</option><option>C</option></select></label>
+        </div>
+        <p class="small">Select the fewest edits on 160 calibration words. Then inspect errors on 166 new words. Lower is better. The highlighted rows show the calibration choices.</p>
+        <div class="scroll" tabindex="0" role="region" aria-label="Site scores">
+          <table class="siteTable"><thead><tr><th>Site</th><th>Calibration edits</th><th>New edits</th><th>New word error rate</th></tr></thead><tbody id="sites"></tbody></table>
+        </div>
+        <p class="answer" id="gain" role="status"></p>
+        <p class="small">Gain equals the mean error rate across all eight positions minus the error rate of the selected position. Average tied choices before computing the difference.</p>
+      </div>
+      <div class="explanation"><h3>What transferred?</h3><div>
+        <p>I simulated each site by filtering Swahili recordings with measured room impulse responses. Whisper large-v3-turbo scored the resulting signals. The first 12 utterances determined the choices. The next 12 measured performance.</p>
+        <p>Giving each region equal weight, calibration lost 0.08 percentage points against a uniform choice. A follow-up with the same choices and 12 additional utterances gained 0.71 points. Both uncertainty intervals include zero. The study gives no reliable evidence of an improvement across rooms.</p>
+        <p>Derived from <a href="https://zenodo.org/records/10852693">Koyama et al., MeshRIR S1-M3969</a> and <a href="https://huggingface.co/datasets/google/fleurs">Google FLEURS</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The table contains aggregate edit counts.</p>
+      </div></div>
+      <nav class="links"><a href="https://github.com/chabelbossa/applied-ai-lab/blob/main/core.js">All 24 site counts and calculation ↗</a></nav>
+    </article>
+    <nav class="next" aria-label="Continue exploring"><a href="#work">← All six studies</a><a id="nextLink" href="#work"></a></nav>
+  </main>
+  <footer class="wrap">
+    <div><strong>Chabel Holdo Bossa</strong><p>Software engineering · Applied mathematics · Benin</p></div>
+    <nav aria-label="Find Chabel"><a href="https://github.com/chabelbossa">GitHub ↗</a><a href="https://www.chester-dev.com/">Portfolio ↗</a></nav>
+    <p class="disclosure">These demonstrations use saved measurements and small browser calculations. The project work includes AI-assisted implementation, analysis and writing. Each study describes its inputs and limits.</p>
+  </footer>
+</body></html>
