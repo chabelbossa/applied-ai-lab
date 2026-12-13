@@ -68,6 +68,7 @@ body:has(.study:target) .next, body:has(.study:target) .back {display:flex}
 .back,.next,.study {max-width:900px;margin:auto}
 .back {padding:30px 0}
 .next {border-top:1px solid var(--line);padding-top:22px}
+#nextLink:empty {display:none}
 .study:target {display:block;scroll-margin-top:19rem}
 .study h2 {font:normal clamp(38px,5vw,67px)/1.05 var(--display);letter-spacing:-.05em;margin:10px 0 18px}
 .study h3 {font-size:21px;letter-spacing:-.024em}
